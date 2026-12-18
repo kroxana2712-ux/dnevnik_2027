@@ -1,0 +1,478 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --color-pearl: #FAF7F2;
+  --color-turquoise: #8CB8B0;
+  --color-orchid: #C49BB0;
+  --color-copper: #B87962;
+  --color-chocolate: #4B3832;
+}
+
+@layer base {
+  :root {
+    color-scheme: light;
+    --diary-bg: #FAF7F2;
+    --diary-card: #FFFDF9;
+    --diary-soft: #F3ECE4;
+    --diary-ink: #4B3832;
+    --diary-ink-muted: #705B54;
+    --diary-ink-soft: #8A746D;
+    --diary-border: rgba(75, 56, 50, 0.12);
+    --diary-accent: #A4624B;
+    --diary-accent-hover: #8E513C;
+    --diary-accent-soft: rgba(164, 98, 75, 0.14);
+    --diary-tint-a: #E8F1EE;
+    --diary-tint-a-border: rgba(114, 160, 150, 0.36);
+    --diary-tint-a-solid: #8CB8B0;
+    --diary-tint-b: #F4EBF0;
+    --diary-tint-b-border: rgba(182, 134, 158, 0.36);
+    --diary-tint-b-solid: #C49BB0;
+    --diary-tint-c: #FCF8F3;
+    --diary-tint-c-border: rgba(180, 146, 128, 0.3);
+    --diary-tint-d: #E9F2EF;
+    --diary-tint-d-border: rgba(114, 164, 154, 0.38);
+    --diary-progress-from: #8CB8B0;
+    --diary-progress-to: #B87962;
+    --diary-aura-a: rgba(140, 184, 176, 0.22);
+    --diary-aura-b: rgba(196, 155, 176, 0.2);
+
+    background-color: var(--diary-bg);
+    color: var(--diary-ink);
+  }
+
+  /* Winter: Декабрь, Январь, Февраль — морозный жемчуг, иней и тихое небо */
+  .season-winter {
+    --diary-bg: #F3F6FA;
+    --diary-card: #FCFDFE;
+    --diary-soft: #E9EFF6;
+    --diary-ink: #433E46;
+    --diary-ink-muted: #65606C;
+    --diary-ink-soft: #817B88;
+    --diary-border: rgba(67, 62, 70, 0.12);
+    --diary-accent: #52748C;
+    --diary-accent-hover: #426176;
+    --diary-accent-soft: rgba(82, 116, 140, 0.14);
+    --diary-tint-a: #E7EFF5;
+    --diary-tint-a-border: rgba(105, 142, 170, 0.36);
+    --diary-tint-a-solid: #89AEC5;
+    --diary-tint-b: #EFEBF5;
+    --diary-tint-b-border: rgba(146, 132, 176, 0.36);
+    --diary-tint-b-solid: #ABA0C6;
+    --diary-tint-c: #F9F7F8;
+    --diary-tint-c-border: rgba(168, 154, 168, 0.3);
+    --diary-tint-d: #E5F0F3;
+    --diary-tint-d-border: rgba(108, 156, 166, 0.38);
+    --diary-progress-from: #89AEC5;
+    --diary-progress-to: #A597BE;
+    --diary-aura-a: rgba(137, 174, 197, 0.22);
+    --diary-aura-b: rgba(165, 151, 190, 0.18);
+  }
+
+  /* Spring: Март, Апрель, Май — утренняя роса, шалфей и цветущая сакура */
+  .season-spring {
+    --diary-bg: #F4F7F2;
+    --diary-card: #FCFDFB;
+    --diary-soft: #EAF1E7;
+    --diary-ink: #443F3B;
+    --diary-ink-muted: #66615A;
+    --diary-ink-soft: #817B73;
+    --diary-border: rgba(68, 63, 59, 0.12);
+    --diary-accent: #537E66;
+    --diary-accent-hover: #436954;
+    --diary-accent-soft: rgba(83, 126, 102, 0.14);
+    --diary-tint-a: #E8F2EB;
+    --diary-tint-a-border: rgba(107, 158, 126, 0.36);
+    --diary-tint-a-solid: #84B395;
+    --diary-tint-b: #F7ECF0;
+    --diary-tint-b-border: rgba(192, 138, 160, 0.36);
+    --diary-tint-b-solid: #C892A8;
+    --diary-tint-c: #FBF8F5;
+    --diary-tint-c-border: rgba(182, 156, 140, 0.3);
+    --diary-tint-d: #E7F2ED;
+    --diary-tint-d-border: rgba(106, 160, 134, 0.38);
+    --diary-progress-from: #84B395;
+    --diary-progress-to: #C892A8;
+    --diary-aura-a: rgba(132, 179, 149, 0.22);
+    --diary-aura-b: rgba(200, 146, 168, 0.2);
+  }
+
+  /* Summer: Июнь, Июль, Август — солнечный лён, мёд и морской бриз */
+  .season-summer {
+    --diary-bg: #FAF6EE;
+    --diary-card: #FFFDF8;
+    --diary-soft: #F3EAD9;
+    --diary-ink: #4B3932;
+    --diary-ink-muted: #705B52;
+    --diary-ink-soft: #8A746A;
+    --diary-border: rgba(75, 57, 50, 0.12);
+    --diary-accent: #AD6540;
+    --diary-accent-hover: #945332;
+    --diary-accent-soft: rgba(173, 101, 64, 0.14);
+    --diary-tint-a: #E5F1EE;
+    --diary-tint-a-border: rgba(105, 166, 156, 0.38);
+    --diary-tint-a-solid: #7FB7AE;
+    --diary-tint-b: #FBF0E3;
+    --diary-tint-b-border: rgba(202, 148, 104, 0.38);
+    --diary-tint-b-solid: #D1976D;
+    --diary-tint-c: #FCF8F2;
+    --diary-tint-c-border: rgba(186, 144, 118, 0.3);
+    --diary-tint-d: #E7F2ED;
+    --diary-tint-d-border: rgba(114, 168, 152, 0.4);
+    --diary-progress-from: #7FB7AE;
+    --diary-progress-to: #C9865B;
+    --diary-aura-a: rgba(127, 183, 174, 0.22);
+    --diary-aura-b: rgba(218, 166, 118, 0.2);
+  }
+
+  /* Autumn: Сентябрь, Октябрь, Ноябрь — бархатный вереск и пряная корица */
+  .season-autumn {
+    --diary-bg: #F8F2EC;
+    --diary-card: #FFFBF7;
+    --diary-soft: #F0E4DC;
+    --diary-ink: #4A3433;
+    --diary-ink-muted: #6F5554;
+    --diary-ink-soft: #8A6F6E;
+    --diary-border: rgba(74, 52, 51, 0.12);
+    --diary-accent: #915460;
+    --diary-accent-hover: #79434E;
+    --diary-accent-soft: rgba(145, 84, 96, 0.14);
+    --diary-tint-a: #F4E9E0;
+    --diary-tint-a-border: rgba(184, 128, 96, 0.36);
+    --diary-tint-a-solid: #C58A67;
+    --diary-tint-b: #F1E6EC;
+    --diary-tint-b-border: rgba(164, 112, 134, 0.38);
+    --diary-tint-b-solid: #B8869B;
+    --diary-tint-c: #FAF4EF;
+    --diary-tint-c-border: rgba(168, 124, 112, 0.32);
+    --diary-tint-d: #ECECE4;
+    --diary-tint-d-border: rgba(140, 148, 122, 0.38);
+    --diary-progress-from: #C58A67;
+    --diary-progress-to: #9D6274;
+    --diary-aura-a: rgba(197, 138, 103, 0.22);
+    --diary-aura-b: rgba(157, 98, 116, 0.2);
+  }
+
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--diary-bg);
+    color: var(--diary-ink);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background-color: var(--diary-bg);
+    color: var(--diary-ink);
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: rgba(196, 155, 176, 0.32);
+    color: #4B3832;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-sans {
+  font-family: var(--font-sans);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Soft page turn transitions */
+@keyframes pageTurnNext {
+  from {
+    opacity: 0;
+    transform: translateX(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes pageTurnPrev {
+  from {
+    opacity: 0;
+    transform: translateX(-14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes pageFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-page-next {
+  animation: pageTurnNext 240ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-page-prev {
+  animation: pageTurnPrev 240ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-page-fade {
+  animation: pageFadeIn 220ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes butterflyArrive {
+  0% {
+    opacity: 0;
+    transform: translateY(12px) scale(0.9);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes butterflyFloat {
+  0%,
+  100% {
+    transform: translate(0px, 0px) rotate(-8deg);
+  }
+  50% {
+    transform: translate(2px, -5px) rotate(-3deg);
+  }
+}
+
+@keyframes wingFlutterLeft {
+  0% {
+    transform: scaleX(0.35) rotate(-6deg);
+  }
+  20% {
+    transform: scaleX(1) rotate(0deg);
+  }
+  36% {
+    transform: scaleX(0.55) rotate(-4deg);
+  }
+  54% {
+    transform: scaleX(1) rotate(0deg);
+  }
+  70% {
+    transform: scaleX(0.68) rotate(-2deg);
+  }
+  86% {
+    transform: scaleX(1) rotate(0deg);
+  }
+  94% {
+    transform: scaleX(0.88) rotate(-1deg);
+  }
+  100% {
+    transform: scaleX(1) rotate(0deg);
+  }
+}
+
+@keyframes wingFlutterRight {
+  0% {
+    transform: scaleX(0.35) rotate(6deg);
+  }
+  20% {
+    transform: scaleX(1) rotate(0deg);
+  }
+  36% {
+    transform: scaleX(0.55) rotate(4deg);
+  }
+  54% {
+    transform: scaleX(1) rotate(0deg);
+  }
+  70% {
+    transform: scaleX(0.68) rotate(2deg);
+  }
+  86% {
+    transform: scaleX(1) rotate(0deg);
+  }
+  94% {
+    transform: scaleX(0.88) rotate(1deg);
+  }
+  100% {
+    transform: scaleX(1) rotate(0deg);
+  }
+}
+
+@keyframes wingBreatheLeft {
+  0%,
+  100% {
+    transform: scaleX(1) rotate(0deg);
+  }
+  14% {
+    transform: scaleX(0.62) rotate(-3deg);
+  }
+  28% {
+    transform: scaleX(1) rotate(0deg);
+  }
+  42% {
+    transform: scaleX(0.78) rotate(-2deg);
+  }
+  56% {
+    transform: scaleX(1) rotate(0deg);
+  }
+}
+
+@keyframes wingBreatheRight {
+  0%,
+  100% {
+    transform: scaleX(1) rotate(0deg);
+  }
+  14% {
+    transform: scaleX(0.62) rotate(3deg);
+  }
+  28% {
+    transform: scaleX(1) rotate(0deg);
+  }
+  42% {
+    transform: scaleX(0.78) rotate(2deg);
+  }
+  56% {
+    transform: scaleX(1) rotate(0deg);
+  }
+}
+
+.animate-butterfly-arrive {
+  animation: butterflyArrive 900ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-butterfly-living {
+  animation:
+    butterflyArrive 900ms cubic-bezier(0.16, 1, 0.3, 1) both,
+    butterflyFloat 5.6s ease-in-out 900ms infinite;
+}
+
+.animate-wing-left {
+  transform-box: view-box;
+  transform-origin: 32px 34px;
+  animation: wingFlutterLeft 2.8s cubic-bezier(0.25, 0.8, 0.3, 1) 120ms both;
+}
+
+.animate-wing-right {
+  transform-box: view-box;
+  transform-origin: 32px 34px;
+  animation: wingFlutterRight 2.8s cubic-bezier(0.25, 0.8, 0.3, 1) 120ms both;
+}
+
+.animate-wing-living-left {
+  transform-box: view-box;
+  transform-origin: 32px 34px;
+  animation:
+    wingFlutterLeft 2.6s cubic-bezier(0.25, 0.8, 0.3, 1) 120ms 1,
+    wingBreatheLeft 5.8s ease-in-out 2.8s infinite;
+}
+
+.animate-wing-living-right {
+  transform-box: view-box;
+  transform-origin: 32px 34px;
+  animation:
+    wingFlutterRight 2.6s cubic-bezier(0.25, 0.8, 0.3, 1) 120ms 1,
+    wingBreatheRight 5.8s ease-in-out 2.8s infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-page-next,
+  .animate-page-prev,
+  .animate-page-fade,
+  .animate-butterfly-arrive,
+  .animate-butterfly-living,
+  .animate-wing-left,
+  .animate-wing-right,
+  .animate-wing-living-left,
+  .animate-wing-living-right {
+    animation: none;
+  }
+}
+
+/* Safe area padding for iOS & edge-to-edge mobile screens */
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.pb-safe-drawer {
+  padding-bottom: calc(1.75rem + env(safe-area-inset-bottom, 0px));
+}
+
+.py-safe-welcome {
+  padding-top: calc(2rem + env(safe-area-inset-top, 0px));
+  padding-bottom: calc(2rem + env(safe-area-inset-bottom, 0px));
+}
+
+@media (min-width: 640px) {
+  .py-safe-welcome {
+    padding-top: calc(3rem + env(safe-area-inset-top, 0px));
+    padding-bottom: calc(3rem + env(safe-area-inset-bottom, 0px));
+  }
+}
+
+/* Crisp mobile tap response without double-tap zoom delay */
+button,
+a {
+  touch-action: manipulation;
+}
+
+/* Prevent iOS Safari viewport auto-zoom when focusing form fields */
+@media (max-width: 767px) {
+  input:not([type="checkbox"]):not([type="radio"]):not([type="file"]),
+  textarea,
+  select {
+    font-size: 16px;
+  }
+}
+
+/* Print / PDF Book Mode */
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 16mm 18mm;
+  }
+
+  html,
+  body {
+    background: #FFFFFF !important;
+    color: #3D2923 !important;
+    font-size: 11pt;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .print-page-break {
+    break-after: page;
+    page-break-after: always;
+  }
+
+  .print-avoid-break {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}
+
+.print-only {
+  display: none;
+}
