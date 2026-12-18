@@ -2,5 +2,7 @@
   "name": "КОД • ОК — Координаты души (Дневник 2027)",
   "description": "Личный электронный дневник на 2027 год для осознанной жизни, вдохновения, размышлений, благодарности и сохранения воспоминаний.",
   "requestFramePermissions": [],
-  "majorCapabilities": []
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }
