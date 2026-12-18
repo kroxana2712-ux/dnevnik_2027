@@ -19,7 +19,7 @@ export default defineConfig(() => {
         manifest: {
           id: '/',
           name: 'КОД • ОК | Координаты души',
-          short_name: 'КОД • ОК',
+          short_name: '2027',
           description: '365 дней моей жизни • 2027. Личный электронный дневник для осознанной жизни, вдохновения, размышлений и благодарности.',
           theme_color: '#FAF7F2',
           background_color: '#FAF7F2',
